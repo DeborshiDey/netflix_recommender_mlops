@@ -1,0 +1,27 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache & compiled code
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE configurations
+.vscode/
+.idea/
+
+# MLflow run tracking
+mlruns/
+outputs/
+
+# DVC local configuration adjustments
+.dvc/config.local
+.dvc/tmp/
+.dvc/cache/
+
+# OS-specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
