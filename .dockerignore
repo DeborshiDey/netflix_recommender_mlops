@@ -1,0 +1,24 @@
+# Exclude python venv and cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Exclude git and DVC tracking files
+.git/
+.gitignore
+.dvc/
+.dvcignore
+data/raw/
+data/raw.dvc
+dvc_remote/
+
+# Exclude IDE folders
+.vscode/
+.idea/
+
+# Exclude scripts and Dockerfile itself
+Dockerfile
+.dockerignore
+deploy.sh
+tests/

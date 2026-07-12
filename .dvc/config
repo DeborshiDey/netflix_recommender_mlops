@@ -1,0 +1,4 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = c:\Users\daeiz\OneDrive\Desktop\Projects\Netflix Recomendation System\dvc_remote
